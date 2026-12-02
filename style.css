@@ -94,10 +94,10 @@ header.nav {
 .nav-links a {
   color: var(--muted);
   text-decoration: none;
-  font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+  font-family: inherit;
   font-size: 13px;
   font-weight: 700;
-  text-transform: uppercase;
+  text-transform: none;
   letter-spacing: 0.04em;
   transition: color 0.15s ease;
 }
@@ -159,10 +159,10 @@ h1 {
   gap: 8px;
   padding: 12px 22px;
   border-radius: 4px;
-  font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+  font-family: inherit;
   font-weight: 750;
   font-size: 13.5px;
-  text-transform: uppercase;
+  text-transform: none;
   letter-spacing: 0.04em;
   text-decoration: none;
   border: 1px solid var(--hairline);
